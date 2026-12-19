@@ -1,25 +1,60 @@
-# GetAPI (`getapi.pro`)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/getapi-pro/.github/main/profile/logo.svg" width="64" height="64" alt="GetAPI logo" />
+</p>
 
-Unified multi-model AI API gateway built for coding agents, multimodal video/image pipelines, and verifiable usage accounting.
+<h1 align="center">GetAPI</h1>
 
-## Engineering Highlights
+<p align="center">
+  Official open-source SDKs, MCP server, n8n community nodes, ComfyUI custom nodes, workflows, and verification tools for <a href="https://getapi.pro">GetAPI (getapi.pro)</a>.
+</p>
 
-- **Native Protocol Pass-Through**: Direct `/v1/messages` support preserving Anthropic Prompt Caching (`cache_read_input_tokens`, `cache_creation_input_tokens`) and Extended Thinking, alongside OpenAI `/v1/responses` and `/v1/chat/completions`.
-- **Single-SKU Multimodal Async Pipeline**: Unified API surface across leading video and image models (`Seedance 2.5`, `Kling 4.0`, `Wan 3.0`, `MiniMax H3`, `Nano Banana 3`, `Qwen-Image 3.0 Pro`) with task polling and 24-hour durable media links.
-- **Verifiable Per-Call Cost Receipts**: Query `/v1/generation?id=<gen_id>` for itemized input, output, cache read/write, and USD cost breakdowns aligned to upstream specifications.
-- **Zero Data Retention**: Stateless request forwarding with unified USD billing.
+<p align="center">
+  <a href="https://getapi.pro"><img src="https://img.shields.io/badge/Website-getapi.pro-09090B?style=flat-square" alt="Website" /></a>
+  <a href="https://www.npmjs.com/package/getapi-mcp-server"><img src="https://img.shields.io/npm/v/getapi-mcp-server?style=flat-square&label=MCP%20npm&color=0D9488" alt="MCP Server npm" /></a>
+  <a href="https://www.npmjs.com/package/n8n-nodes-getapi-pro"><img src="https://img.shields.io/npm/v/n8n-nodes-getapi-pro?style=flat-square&label=n8n%20npm&color=0284C7" alt="n8n Node npm" /></a>
+  <a href="https://registry.comfy.org/publishers/getapi-pro/nodes/getapi-comfyui-nodes"><img src="https://img.shields.io/badge/ComfyUI_Registry-getapi--comfyui--nodes-0D9488?style=flat-square" alt="ComfyUI Registry" /></a>
+  <a href="https://github.com/getapi-pro/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/License-MIT-334155?style=flat-square" alt="MIT License" /></a>
+</p>
 
-## Open-Source Repositories (MIT)
+---
 
-| Repository | Purpose | Guide |
-| :--- | :--- | :--- |
-| [getapi-examples](https://github.com/getapi-pro/getapi-examples) | Claude Code, Cursor, Codex & `/v1/generation` cache/cost verifiers | [Coding API](https://getapi.pro/solutions/coding-api) |
-| [getapi-comfyui-nodes](https://github.com/getapi-pro/getapi-comfyui-nodes) | 6 ComfyUI custom nodes + JSON workflows for video & image orchestration | [ComfyUI Docs](https://getapi.pro/docs/comfyui) |
-| [n8n-workflows](https://github.com/getapi-pro/n8n-workflows) | Import-ready n8n async video generation & cost receipt pipelines | [AI Video API](https://getapi.pro/solutions/ai-video-api) |
+## Open-Source Integrations (MIT)
 
-## Documentation & Reference
+| Repository | Latest | Highlights | Registry / Docs |
+| :--- | :--- | :--- | :--- |
+| [`getapi-mcp-server`](https://github.com/getapi-pro/getapi-mcp-server) | [`v0.2.0`](https://github.com/getapi-pro/getapi-mcp-server/releases/tag/v0.2.0) | Official MCP server with 9 tools (catalog, pricing, chat/Responses, image, video, TTS, ASR, task recovery, receipt), 2 resources, read-only `doctor`, and `config` generator for 10 MCP clients. | [npm](https://www.npmjs.com/package/getapi-mcp-server) / [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.getapi-pro/getapi-mcp-server) |
+| [`n8n-nodes-getapi`](https://github.com/getapi-pro/n8n-nodes-getapi) | [`v0.2.0`](https://github.com/getapi-pro/n8n-nodes-getapi/releases/tag/v0.2.0) | Official n8n community node (`n8n-nodes-getapi-pro`) with 0 runtime dependencies, 11 live catalog dropdowns, chat/Responses/Anthropic Messages, image editing, binary I2V video chaining, TTS, and ASR. | [npm](https://www.npmjs.com/package/n8n-nodes-getapi-pro) / [Quickstart](https://getapi.pro/docs/quickstart) |
+| [`getapi-comfyui-nodes`](https://github.com/getapi-pro/getapi-comfyui-nodes) | [`v1.1.0`](https://github.com/getapi-pro/getapi-comfyui-nodes/releases/tag/v1.1.0) | 11 ComfyUI nodes covering Seedance, Kling, Wan, HappyWan, MiniMax H3 video/image, Nano Banana, GPT Image, Qwen Image, TTS, task recovery, shared config, and receipt audit, with native `ProgressBar` and cancel support. | [ComfyUI Registry](https://registry.comfy.org/publishers/getapi-pro/nodes/getapi-comfyui-nodes) / [ComfyUI Docs](https://getapi.pro/docs/comfyui) |
+| [`n8n-workflows`](https://github.com/getapi-pro/n8n-workflows) | [`v1.0.0`](https://github.com/getapi-pro/n8n-workflows/releases/tag/v1.0.0) | 6 import-ready n8n workflow templates with native Header Auth / `GetAPI API` credentials, bounded async polling, real multi-model routing, canvas sticky notes, and official node showcase. | [AI Video API](https://getapi.pro/solutions/ai-video-api) |
+| [`getapi-examples`](https://github.com/getapi-pro/getapi-examples) | [`v1.0.0`](https://github.com/getapi-pro/getapi-examples/releases/tag/v1.0.0) | Zero-cost connectivity checker (`--check-only`), Anthropic and OpenAI Responses receipt verifier, IDE setup scripts, Python/TypeScript/cURL examples, and engineering guides. | [Coding API](https://getapi.pro/solutions/coding-api) |
 
-- **Quickstart**: [https://getapi.pro/docs/quickstart](https://getapi.pro/docs/quickstart)
-- **Model Directory**: [https://getapi.pro/models](https://getapi.pro/models)
-- **Architecture & Fee Comparison**: [https://getapi.pro/compare/getapi-vs-openrouter](https://getapi.pro/compare/getapi-vs-openrouter)
-- **Support**: `support@getapi.pro`
+## Quick Start
+
+```bash
+# 1. Configure GetAPI MCP Server for Cursor (or claude-code, vscode, windsurf, cline, etc.)
+npx -y getapi-mcp-server config cursor
+
+# 2. Install the official n8n community node in n8n Settings -> Community Nodes
+#    Package name: n8n-nodes-getapi-pro
+
+# 3. Install ComfyUI custom nodes via ComfyUI Registry CLI
+comfy node install getapi-comfyui-nodes
+
+# 4. Run zero-cost connectivity check against your key and live catalog
+git clone https://github.com/getapi-pro/getapi-examples.git
+python getapi-examples/verify/verify_getapi.py --check-only
+```
+
+## Engineering and Security Guarantees
+
+- **Native Protocol Pass-Through**: Direct `/v1/messages` (preserving Anthropic Prompt Caching and Extended Thinking), OpenAI `/v1/responses`, `/v1/chat/completions`, and native async video/image/audio protocols through one unified `https://api.getapi.pro` host.
+- **Verifiable Per-Call Receipts**: Query `GET /v1/generation?id=<generation_id>` on any integration to inspect itemized input, output, cached token counts, latency, and exact USD cost.
+- **Supply-Chain and SSRF Hardening**: Both npm packages publish via pure GitHub Actions OIDC Trusted Publishing with SLSA provenance attestations. Client integrations enforce official host allowlists, SSRF-safe media downloads, streaming byte limits, and secret redaction. See [`SECURITY.md`](https://github.com/getapi-pro/.github/blob/main/SECURITY.md).
+- **Zero Prompt Data Retention**: Stateless request forwarding with transparent, live USD pricing published at [`getapi.pro/pricing`](https://getapi.pro/pricing) and [`getapi.pro/models`](https://getapi.pro/models).
+
+## Documentation and Community
+
+- **Documentation**: [English Quickstart](https://getapi.pro/docs/quickstart) | [简体中文快速开始](https://getapi.pro/zh-cn/docs/quickstart)
+- **Live Models and Pricing**: [Models](https://getapi.pro/models) | [Pricing](https://getapi.pro/pricing) | [中文价目表](https://getapi.pro/zh-cn/pricing)
+- **Architecture Comparison**: [GetAPI vs OpenRouter](https://getapi.pro/compare/getapi-vs-openrouter)
+- **Community and Support**: [Telegram `@getapipro`](https://t.me/getapipro) | `support@getapi.pro`
