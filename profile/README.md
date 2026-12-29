@@ -23,8 +23,8 @@
 
 Explore the official Skill Center at [`getapi.pro/skills`](https://getapi.pro/skills) with shared local `getapi_creator` MCP support across **16 AI clients** (including Claude Code, Cursor, Codex, WorkBuddy, Cherry Studio, Zed, goose, VS Code, and Copilot CLI):
 
-- **[`getapi-image` (`v1.0.0`)](https://getapi.pro/skills/getapi-image)**: Text-to-image, multi-reference binding, and PNG mask editing with live USD pre-quote approval before execution, OS keychain credential isolation, Ed25519 offline-signed package design, and local receipt recovery.
-- **[`getapi-video` (`v1.0.0`)](https://getapi.pro/skills/getapi-video)**: 4K video generation covering text-to-video, first/last keyframes, native audio sync, live USD pre-quote approval, and receipt-based recovery after disconnects.
+- **[`getapi-image` (`v1.0.0`)](https://getapi.pro/skills/getapi-image)**: Text-to-image, multi-reference binding, and PNG mask editing with live USD pre-quote approval before execution, OS keychain credential isolation, Ed25519-signed `v1.0.0` (`sequence=1`) bundles live for Linux x64, Linux ARM64, and `any` (macOS and Windows ready today via `getapi-pro/skills` + `getapi-mcp-server`, with signed native packages rolling out in `sequence=2`), and local receipt recovery.
+- **[`getapi-video` (`v1.0.0`)](https://getapi.pro/skills/getapi-video)**: 4K video generation covering text-to-video, first/last keyframes, native audio sync, live USD pre-quote approval, Ed25519-signed `v1.0.0` (`sequence=1`) bundles live for Linux x64, Linux ARM64, and `any`, and receipt-based recovery after disconnects.
 - **Open-Source Agent Skills ([`getapi-pro/skills`](https://github.com/getapi-pro/skills))**: Install `getapi-pricing`, `getapi-image`, and `getapi-video` directly via `npx skills add getapi-pro/skills` (backed today by the cross-platform `getapi-mcp-server` npm runtime).
 
 ## Open-Source Integrations (MIT)
