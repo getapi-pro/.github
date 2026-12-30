@@ -19,13 +19,14 @@
 
 ---
 
-## Official AI Agent Skills and Shared Local MCP (16 Clients)
+## Official AI Agent Skills and Shared MCP (`getapi-mcp-server`)
 
-Explore the official Skill Center at [`getapi.pro/skills`](https://getapi.pro/skills) with shared local `getapi_creator` MCP support across **16 AI clients** (including Claude Code, Cursor, Codex, WorkBuddy, Cherry Studio, Zed, goose, VS Code, and Copilot CLI):
+Explore the official Skill Center at [`getapi.pro/skills`](https://getapi.pro/skills). All official MIT skills install from [`getapi-pro/skills`](https://github.com/getapi-pro/skills) across **macOS, Windows, and Linux** and share one `npx -y getapi-mcp-server` stdio server (Node.js 20+):
 
-- **[`getapi-image` (`v1.0.0`)](https://getapi.pro/skills/getapi-image)**: Text-to-image, multi-reference binding, and PNG mask editing with live USD pre-quote approval before execution, OS keychain credential isolation, Ed25519-signed `v1.0.0` (`sequence=1`) bundles live for Linux x64, Linux ARM64, and `any` (macOS and Windows ready today via `getapi-pro/skills` + `getapi-mcp-server`, with signed native packages rolling out in `sequence=2`), and local receipt recovery.
-- **[`getapi-video` (`v1.0.0`)](https://getapi.pro/skills/getapi-video)**: 4K video generation covering text-to-video, first/last keyframes, native audio sync, live USD pre-quote approval, Ed25519-signed `v1.0.0` (`sequence=1`) bundles live for Linux x64, Linux ARM64, and `any`, and receipt-based recovery after disconnects.
-- **Open-Source Agent Skills ([`getapi-pro/skills`](https://github.com/getapi-pro/skills))**: Install `getapi-pricing`, `getapi-image`, and `getapi-video` directly via `npx skills add getapi-pro/skills` (backed today by the cross-platform `getapi-mcp-server` npm runtime).
+- **[`getapi-pricing`](https://github.com/getapi-pro/skills/tree/main/skills/getapi-pricing)**: Keyless live model lookup, official USD rate comparison, prompt cache tier inspection, and workload cost estimation.
+- **[`getapi-image`](https://getapi.pro/skills/getapi-image)**: Text-to-image and multi-reference image editing with mandatory live USD pre-quote approval before billing, optional local saving, and `/v1/generation` receipt verification.
+- **[`getapi-video`](https://getapi.pro/skills/getapi-video)**: Non-blocking async text-to-video and opening-frame image-to-video workflows with pre-quote approval, `engine` / `taskId` progress polling, MP4 download, and receipt auditing.
+- **One-Command Install**: `npx skills add getapi-pro/skills` (or install individual skills with `--skill <name>`) and connect via `npx -y getapi-mcp-server`.
 
 ## Open-Source Integrations (MIT)
 
