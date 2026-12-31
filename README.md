@@ -16,4 +16,4 @@ This is GitHub's special organization community-health repository for [**GetAPI 
 - [`n8n-workflows`](https://github.com/getapi-pro/n8n-workflows) — Import-ready n8n workflow templates
 - [`getapi-examples`](https://github.com/getapi-pro/getapi-examples) — Connectivity verifier, IDE setup scripts, SDK examples, and guides
 
-For documentation, live models, and USD pricing, visit [`getapi.pro`](https://getapi.pro).
+For documentation, live models, and USD pricing, visit [`getapi.pro`](https://getapi.pro). Follow updates on [X `@getapi_pro`](https://x.com/getapi_pro) or join [Telegram `@getapipro`](https://t.me/getapipro).
