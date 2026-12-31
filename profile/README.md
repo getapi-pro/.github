@@ -70,3 +70,4 @@ python getapi-examples/verify/verify_getapi.py --check-only
 - **Live Models and Pricing**: [Models](https://getapi.pro/models) | [Pricing](https://getapi.pro/pricing) | [中文价目表](https://getapi.pro/zh-cn/pricing) | [Playground](https://getapi.pro/playground)
 - **Architecture Comparison**: [GetAPI vs OpenRouter](https://getapi.pro/compare/getapi-vs-openrouter)
 - **Community and Support**: [X `@getapi_pro`](https://x.com/getapi_pro) | [Telegram `@getapipro`](https://t.me/getapipro) | `support@getapi.pro`
+- **Official Domain**: `getapi.pro` (operated by Kaelis Technologies, S.L., Spain, EU; legacy `getapi.one` is permanently retired and 301-redirected to `getapi.pro`).
